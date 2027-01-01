@@ -1,15 +1,25 @@
 # Hi, I'm Siddharth Kumar 👋
 
-Aspiring software developer and B.Tech student (Class of 2027), based in Noida.
+Aspiring software developer and final-year B.Tech CSE student (Class of 2027), based in Noida.
 
-I'm currently learning Flutter and app development, and building projects to turn what I learn into real products.
+I focus on Java and core computer science, and I'm currently learning Flutter and app development — building projects to turn what I learn into real products.
+
+## Skills
+
+- **Languages:** Java, Python, C, C++, SQL, HTML, CSS, JavaScript
+- **App & data:** Flutter, Pandas, NumPy, Seaborn, Microsoft Excel
+- **Concepts:** OOP, Data Structures & Algorithms, Problem Solving
 
 ## Currently building
 
 - **[Personal Finance Manager](https://github.com/Siddharth-W-D/profesional-finance-tracker)** — a personal finance tracker with separate frontend and backend
 
-## Learning
+## Projects I've built
 
-- Flutter & app development
-- Java
-- Building clean, useful software products
+- **Expense Tracker** — Java
+- **College Event Management System**
+- **Banking System** — C++
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/siddharth-kumar-81966242a/)
