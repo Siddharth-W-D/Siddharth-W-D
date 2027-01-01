@@ -12,7 +12,7 @@ I focus on Java and core computer science, and I'm currently learning Flutter an
 
 ## Currently building
 
-- **[Personal Finance Manager](https://github.com/Siddharth-W-D/profesional-finance-tracker)** — a personal finance tracker with separate frontend and backend
+- **[Personal Finance Manager](https://github.com/Siddharth-W-D/professional-finance-tracker)** — a personal finance tracker with separate frontend and backend
 
 ## Projects I've built
 
@@ -22,4 +22,4 @@ I focus on Java and core computer science, and I'm currently learning Flutter an
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/siddharth-kumar-81966242a/)
+- [LinkedIn](https://www.linkedin.com/in/siddharth-kumar-cse/)
