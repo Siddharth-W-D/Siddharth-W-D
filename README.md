@@ -2,6 +2,8 @@
 
 Aspiring software developer and final-year B.Tech CSE student (Class of 2027), based in Noida.
 
+🌐 Portfolio: [siddharth-kumar portfolio](https://muse.ai/s/portfolio-website-xua70xwxpzgxkem/zkT5aFXwmYDlhQchNpckK537lvkC0mJC_fdHAAkaPCc)
+
 I focus on Java and core computer science, and I'm currently learning Flutter and app development — building projects to turn what I learn into real products.
 
 ## Skills
