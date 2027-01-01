@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Siddharth Kumar 👋
 
-<!--
-**Siddharth-W-D/Siddharth-W-D** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring software developer and B.Tech student (Class of 2027), based in Noida.
 
-Here are some ideas to get you started:
+I'm currently learning Flutter and app development, and building projects to turn what I learn into real products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building
+
+- **[Personal Finance Manager](https://github.com/Siddharth-W-D/profesional-finance-tracker)** — a personal finance tracker with separate frontend and backend
+
+## Learning
+
+- Flutter & app development
+- Java
+- Building clean, useful software products
